@@ -1,0 +1,6 @@
+{
+  "name": "Chrono Luxe",
+  "description": "Curated luxury timepieces designed for collectors who appreciate architectural elegance, Swiss-inspired precision, and enduring craft.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
